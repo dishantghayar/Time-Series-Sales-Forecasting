@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pandas==3.0.1
+numpy>=1.26
+scikit-learn
+statsmodels
+tensorflow
+matplotlib
